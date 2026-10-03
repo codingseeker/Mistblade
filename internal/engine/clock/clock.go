@@ -1,8 +1,8 @@
 package clock
 
 type Clock struct {
-	Ticks  uint64
-	Paused bool
+	Ticks  uint64 `json:"ticks"`
+	Paused bool   `json:"paused"`
 }
 
 func New() *Clock {
