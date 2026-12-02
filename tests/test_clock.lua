@@ -1,0 +1,25 @@
+local H = require("tests.harness")
+local clock = require("engine.clock")
+
+H.test("clock advance moves forward and zero is a noop", function()
+  local c = clock.new()
+  c:advance(5)
+  H.eq(c.ticks, 5)
+  c:advance(0)
+  H.eq(c.ticks, 5)
+end)
+
+H.test("clock paused blocks advance but not step", function()
+  local c = clock.new()
+  c:advance(3)
+  c:pause()
+  c:advance(10)
+  H.eq(c.ticks, 3)
+  c:step()
+  H.eq(c.ticks, 4)
+  c:resume()
+  c:advance(2)
+  H.eq(c.ticks, 6)
+end)
+
+return H

@@ -1,0 +1,72 @@
+return {
+  name = "Emerald Cave Depths",
+  kind = "cavern",
+  width = 44,
+  height = 24,
+  interior = true,
+  seed = "emerald-cave",
+  sky = { R = 24, G = 32, B = 34, A = 255 },
+  ambient = { "mote", "qi" },
+  spawn = { tx = 22, ty = 3 },
+
+  paint = {
+    { "fill", "rock" },
+    { "rect", "dirt", 18, 5, 26, 12 },
+    { "rect", "dirt", 6, 13, 38, 20 },
+    { "rect", "path", 21, 3, 22, 20 },
+    { "rect", "path", 6, 16, 38, 17 },
+    { "ellipse", "water", 10, 17, 3, 2 },
+    { "ellipse", "water", 34, 18, 3, 2 },
+    { "ellipse", "water", 22, 8, 2, 1 },
+    { "shore", "sand", 1, { "water", "deep" } },
+    { "fence", "rock", 1, 1, 44, 2, { { 21, 2, 23, 2 } } },
+    { "fence", "rock", 1, 22, 44, 24, { { 21, 22, 23, 22 } } },
+    { "fence", "rock", 1, 3, 3, 21 },
+    { "fence", "rock", 41, 3, 44, 21 },
+    { "rect", "rock", 14, 11, 16, 13 },
+    { "rect", "rock", 28, 11, 30, 13 },
+    { "rim", "rock", "cliff_face", "cliff_top" },
+  },
+
+  props = {
+    { "prop", "jade_crystal", 19, 6 },
+    { "prop", "jade_crystal", 25, 6 },
+    { "prop", "jade_crystal", 22, 9 },
+    { "prop", "jade_crystal", 12, 15 },
+    { "prop", "jade_crystal", 15, 19 },
+    { "prop", "jade_crystal", 30, 14 },
+    { "prop", "jade_crystal", 27, 19 },
+    { "prop", "rock", 8, 13 },
+    { "prop", "rock", 36, 13 },
+    { "prop", "rock", 8, 20 },
+    { "prop", "rock", 36, 20 },
+    { "prop", "shrine", 22, 20 },
+    { "prop", "lantern", 18, 4 },
+    { "prop", "lantern", 25, 4 },
+    { "prop", "bush", 6, 13 },
+    { "prop", "bush", 38, 13 },
+    { "trail", "rock", 17, 14, 19, 20, 3 },
+    { "trail", "rock", 24, 14, 26, 20, 3 },
+  },
+
+  npcs = {},
+
+  interactables = {
+    { name = "deep jade vein", kind = "mine", tx = 19, ty = 8 },
+    { name = "cave spring", kind = "spring", tx = 25, ty = 9 },
+    { name = "cave shrine", kind = "shrine", tx = 22, ty = 19 },
+    { name = "miner's stele", kind = "lore", tx = 22, ty = 4 },
+  },
+
+  creatures = {
+    { role = "beast", tx = 16, ty = 18 },
+    { role = "beast", tx = 29, ty = 18 },
+    { role = "beast", tx = 22, ty = 10 },
+    { role = "spirit", tx = 20, ty = 13 },
+    { role = "spirit", tx = 25, ty = 13 },
+  },
+
+  exits = {
+    { name = "Cave Mouth", tx = 22, ty = 2, target = "Qinghe Valley", side = "top" },
+  },
+}
